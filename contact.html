@@ -377,14 +377,13 @@ nav a.active{
 
 
 /* =========================
-   FACEBOOK FULL SCREEN
+   FACEBOOK FEED
+   CENTER
 ========================= */
 
 .facebook-feed{
-    width:100vw;
+    width:100%;
     margin-top:50px;
-    margin-left:calc(50% - 50vw);
-    margin-right:calc(50% - 50vw);
 }
 
 .facebook-feed-title{
@@ -399,7 +398,6 @@ nav a.active{
 
 .facebook-feed-box{
     width:100%;
-
     min-height:720px;
 
     background:white;
@@ -419,7 +417,8 @@ nav a.active{
 
 .facebook-feed-box .fb-page{
     width:100% !important;
-    max-width:1400px !important;
+    max-width:700px !important;
+    margin:0 auto !important;
 }
 
 
@@ -503,9 +502,6 @@ footer{
     }
 
     .facebook-feed{
-        width:100vw;
-        margin-left:calc(50% - 50vw);
-        margin-right:calc(50% - 50vw);
         margin-top:35px;
     }
 
@@ -516,6 +512,12 @@ footer{
     .facebook-feed-box{
         padding:10px;
         min-height:650px;
+    }
+
+    .facebook-feed-box .fb-page{
+        max-width:700px !important;
+        width:100% !important;
+        margin:0 auto !important;
     }
 
 }
@@ -877,7 +879,7 @@ class="official-facebook">
 
 
 <!-- =========================
-     FACEBOOK FULL SCREEN FEED
+     FACEBOOK TIMELINE
 ========================= -->
 
 <div class="facebook-feed">
@@ -897,7 +899,7 @@ class="official-facebook">
 class="fb-page"
 data-href="https://www.facebook.com/LoksewaJob123"
 data-tabs="timeline"
-data-width="1400"
+data-width="700"
 data-height="700"
 data-small-header="false"
 data-adapt-container-width="true"
@@ -1084,4 +1086,4 @@ function setLanguage(lang){
 
 
 </body>
-</html>
+    </html>
