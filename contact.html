@@ -377,12 +377,14 @@ nav a.active{
 
 
 /* =========================
-   FACEBOOK TIMELINE
+   FACEBOOK FULL SCREEN
 ========================= */
 
 .facebook-feed{
-    width:100%;
+    width:100vw;
     margin-top:50px;
+    margin-left:calc(50% - 50vw);
+    margin-right:calc(50% - 50vw);
 }
 
 .facebook-feed-title{
@@ -397,15 +399,16 @@ nav a.active{
 
 .facebook-feed-box{
     width:100%;
+
     min-height:720px;
 
     background:white;
 
-    border-radius:24px;
+    border-radius:0;
 
     padding:20px;
 
-    box-shadow:0 10px 30px rgba(0,0,0,.07);
+    box-shadow:none;
 
     overflow:hidden;
 
@@ -416,25 +419,7 @@ nav a.active{
 
 .facebook-feed-box .fb-page{
     width:100% !important;
-    max-width:100% !important;
-}
-
-@media(max-width:600px){
-
-    .facebook-feed{
-        margin-top:35px;
-    }
-
-    .facebook-feed-title h2{
-        font-size:28px;
-    }
-
-    .facebook-feed-box{
-        padding:10px;
-        border-radius:18px;
-        min-height:650px;
-    }
-
+    max-width:1400px !important;
 }
 
 
@@ -517,6 +502,22 @@ footer{
         padding:6px 10px;
     }
 
+    .facebook-feed{
+        width:100vw;
+        margin-left:calc(50% - 50vw);
+        margin-right:calc(50% - 50vw);
+        margin-top:35px;
+    }
+
+    .facebook-feed-title h2{
+        font-size:28px;
+    }
+
+    .facebook-feed-box{
+        padding:10px;
+        min-height:650px;
+    }
+
 }
 
 
@@ -540,7 +541,9 @@ footer{
 <body>
 
 
-<!-- FACEBOOK SDK -->
+<!-- =========================
+     FACEBOOK SDK
+========================= -->
 
 <div id="fb-root"></div>
 
@@ -874,7 +877,7 @@ class="official-facebook">
 
 
 <!-- =========================
-     FACEBOOK TIMELINE
+     FACEBOOK FULL SCREEN FEED
 ========================= -->
 
 <div class="facebook-feed">
@@ -894,7 +897,7 @@ class="official-facebook">
 class="fb-page"
 data-href="https://www.facebook.com/LoksewaJob123"
 data-tabs="timeline"
-data-width="1200"
+data-width="1400"
 data-height="700"
 data-small-header="false"
 data-adapt-container-width="true"
@@ -1081,4 +1084,4 @@ function setLanguage(lang){
 
 
 </body>
-    </html>
+</html>
