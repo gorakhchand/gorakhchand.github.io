@@ -377,6 +377,68 @@ nav a.active{
 
 
 /* =========================
+   FACEBOOK TIMELINE
+========================= */
+
+.facebook-feed{
+    width:100%;
+    margin-top:50px;
+}
+
+.facebook-feed-title{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.facebook-feed-title h2{
+    font-size:34px;
+    color:#5b21b6;
+}
+
+.facebook-feed-box{
+    width:100%;
+    min-height:720px;
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.07);
+
+    overflow:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+}
+
+.facebook-feed-box .fb-page{
+    width:100% !important;
+    max-width:100% !important;
+}
+
+@media(max-width:600px){
+
+    .facebook-feed{
+        margin-top:35px;
+    }
+
+    .facebook-feed-title h2{
+        font-size:28px;
+    }
+
+    .facebook-feed-box{
+        padding:10px;
+        border-radius:18px;
+        min-height:650px;
+    }
+
+}
+
+
+/* =========================
    FOOTER
 ========================= */
 
@@ -476,6 +538,15 @@ footer{
 
 
 <body>
+
+
+<!-- FACEBOOK SDK -->
+
+<div id="fb-root"></div>
+
+<script async defer crossorigin="anonymous"
+src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v20.0">
+</script>
 
 
 <!-- =========================
@@ -789,7 +860,7 @@ and knowledge are shared.
 <!-- OFFICIAL FACEBOOK PAGE -->
 
 <a
-href="https://www.facebook.com/share/1KtQiC1oYN/"
+href="https://www.facebook.com/LoksewaJob123"
 target="_blank"
 rel="noopener noreferrer"
 class="official-facebook">
@@ -797,6 +868,52 @@ class="official-facebook">
 📘 OFFICIAL FACEBOOK PAGE
 
 </a>
+
+</div>
+
+
+
+<!-- =========================
+     FACEBOOK TIMELINE
+========================= -->
+
+<div class="facebook-feed">
+
+<div class="facebook-feed-title">
+
+<h2>
+📘 Facebook Updates
+</h2>
+
+</div>
+
+
+<div class="facebook-feed-box">
+
+<div
+class="fb-page"
+data-href="https://www.facebook.com/LoksewaJob123"
+data-tabs="timeline"
+data-width="1200"
+data-height="700"
+data-small-header="false"
+data-adapt-container-width="true"
+data-hide-cover="false"
+data-show-facepile="true">
+
+<blockquote
+cite="https://www.facebook.com/LoksewaJob123"
+class="fb-xfbml-parse-ignore">
+
+<a href="https://www.facebook.com/LoksewaJob123">
+Loksewa Job 123
+</a>
+
+</blockquote>
+
+</div>
+
+</div>
 
 </div>
 
